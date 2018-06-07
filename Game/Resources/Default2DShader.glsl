@@ -21,7 +21,7 @@ void main()
 
 #version 420 core
 
-out vec4 fColor;
+layout (location = 0) out vec4 fColor;
 in vec2 fTexCoords;
 
 uniform sampler2D diffuse;
